@@ -1,0 +1,4 @@
+drawio-viewer.js is the unmodified js/viewer-static.min.js from jgraph/drawio v29.6.1.
+Source: https://github.com/jgraph/drawio
+License: Apache-2.0
+It renders .drawio inside the editor. Resource paths are pointed at this plugin so it does not call diagrams.net.

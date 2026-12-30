@@ -1,0 +1,4 @@
+office-engine.embed.js is the unmodified browser build of @p10node/office-engine 0.24.0.
+Source and license: https://github.com/p10node/office-engine
+The MIT license is OFFICE_ENGINE_LICENSE.txt. Other notices are THIRD_PARTY_LICENSES.txt.
+The plugin does not run macros and does not send the file anywhere.

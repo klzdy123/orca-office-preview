@@ -1,0 +1,67 @@
+{
+  "manifestVersion": 2,
+  "id": "office-preview",
+  "name": "办公预览",
+  "version": "0.1.0",
+  "description": "在 Orca 标签页里只读打开 Orca 自己不会默认预览的办公文件：WPS 自有格式，Word 老格式和含宏文档，Excel、PowerPoint，以及脑图和 draw.io。不占用 PDF 和 .docx。非金山、非微软官方。",
+  "license": "MIT",
+  "repository": "https://github.com/klzdy123/orca-office-preview",
+  "engines": {
+    "orca": ">=1.4.248"
+  },
+  "execution": "sandboxed-ui",
+  "pluginApi": 1,
+  "contributes": {
+    "customEditors": [
+      {
+        "id": "document",
+        "title": "文档",
+        "extensions": [
+          ".wps",
+          ".wpt",
+          ".et",
+          ".ett",
+          ".dps",
+          ".dpt",
+          ".doc",
+          ".docm",
+          ".xls",
+          ".xlsx",
+          ".xlsm",
+          ".ppt",
+          ".pptx",
+          ".pptm"
+        ],
+        "entry": "editor/main.ts",
+        "contentKind": "bytes",
+        "priority": "default",
+        "frame": "isolated"
+      },
+      {
+        "id": "drawing",
+        "title": "绘图",
+        "extensions": [".drawio"],
+        "entry": "editor/main.ts",
+        "contentKind": "text",
+        "priority": "default"
+      },
+      {
+        "id": "mindmap",
+        "title": "脑图",
+        "extensions": [".xmind"],
+        "entry": "editor/main.ts",
+        "contentKind": "bytes",
+        "priority": "default",
+        "frame": "isolated"
+      },
+      {
+        "id": "freemind",
+        "title": "脑图",
+        "extensions": [".mm"],
+        "entry": "editor/main.ts",
+        "contentKind": "text",
+        "priority": "default"
+      }
+    ]
+  }
+}
