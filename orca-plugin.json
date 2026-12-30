@@ -2,9 +2,9 @@
   "manifestVersion": 2,
   "id": "office-preview",
   "name": "办公预览",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "在 Orca 标签页里只读打开 Orca 自己不会默认预览的办公文件：WPS 自有格式，Word 老格式和含宏文档，Excel、PowerPoint，以及脑图和 draw.io。不占用 PDF 和 .docx。非金山、非微软官方。",
-  "license": "MIT",
+  "license": "LicenseRef-MITNC-1.1",
   "repository": "https://github.com/klzdy123/orca-office-preview",
   "engines": {
     "orca": ">=1.4.248"

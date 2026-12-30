@@ -54,4 +54,4 @@ orca plugin dev load . --approve
 
 ## 许可
 
-插件自己的代码是 MIT。`vendor/office-engine.embed.js` 是未改过的 office-engine 构建，许可见 `vendor/OFFICE_ENGINE_LICENSE.txt` 和 `vendor/THIRD_PARTY_LICENSES.txt`。
+插件自己的代码是 MITNC-1.1（`LicenseRef-MITNC-1.1`）。NC 指 No Capture，不是禁止商用。`vendor/office-engine.embed.js` 仍是 MIT，`vendor/drawio-viewer.js` 仍是 Apache-2.0，两份都未改字节。

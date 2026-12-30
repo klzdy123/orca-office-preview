@@ -15,6 +15,7 @@
 
 ## 最近验证
 
+- 2026-12-30 16:57 自有代码改为 MITNC-1.1，版本 0.1.1。内置 office-engine 和 draw.io 查看器许可不动。`v0.1.0` 标签仍是 MIT
 - 2026-12-30 16:49 按「Orca 已有默认就移除」删掉 PDF 预览和 `.docx`。清单里不再注册这两类。`orca plugin check`、8 个路由测试、`dev reload` 通过。没有再打开真实文件核对画面
 - 2026-12-30 16:40 加上 `.xmind`、`.mm` 和 `.pdf`。样例脑图画了「支付流程 / 小程序支付 / 码牌扫码 / 返回结果」。样例 PDF 在 Orca 里截了图。随后 PDF 已移除
 - 2026-12-30 16:10 文档视图加上 Word、Excel、PowerPoint 的 `.doc` `.docx` `.xls` `.xlsx` `.ppt` `.pptx` 及含宏后缀。路由测试通过，插件已重新加载。没有逐个打开真实的 docx、xlsx、pptx
